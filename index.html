@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ridoy Hasan | Physics, Applied ML, Scientific Machine Learning</title>
-<meta name="description" content="Physics graduate and ML intern at FlyRank AI. Honest validation, reproducible research, and a paper built on a 79M-row production search warehouse.">
+<meta name="description" content="Ridoy Hasan, physics graduate from Comilla University. Projects on estimating heat diffusivity and prioritizing pages for search click-decline review.">
 <meta name="theme-color" content="#14302b">
 <meta property="og:title" content="Ridoy Hasan | Physics and Scientific Machine Learning">
-<meta property="og:description" content="Machine learning I try hard to break before I trust it. Paper, code, and timeline.">
+<meta property="og:description" content="Research on heat diffusion, a FlyRank machine learning capstone, and experience in physics and applied machine learning.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
 body{margin:0;font:1.02rem/1.65 'IBM Plex Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
 a{color:var(--g)}a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
-.hero{position:relative;min-height:100svh;background:var(--board);color:var(--chalk);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.hero{position:relative;min-height:min(36rem,100svh);background:var(--board);color:var(--chalk);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
 #bg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 nav{position:relative;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;padding:1.4rem clamp(1.2rem,5vw,4rem);z-index:2}
 nav a{color:var(--chalk);text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
@@ -27,10 +27,6 @@ nav a{color:var(--chalk);text-decoration:none;font-weight:500}nav a:hover{text-d
 .btns{display:flex;flex-wrap:wrap;gap:.8rem}
 .btn{padding:.7rem 1.2rem;border:2px solid var(--chalk);color:var(--chalk);text-decoration:none;font-weight:600;border-radius:3px}
 .btn.p{background:var(--yellow);border-color:var(--yellow);color:var(--board)}.btn:hover{transform:translateY(-2px)}
-.hint{font-size:.85rem;opacity:.7;margin:1.4rem 0 0}
-.q{margin:1.6rem 0 0;padding-left:1rem;border-left:3px solid var(--yellow);max-width:36rem}
-.q p{font-family:Fraunces,serif;font-size:1.15rem;margin:0 0 .3rem}.q small{opacity:.75}
-.q button{display:block;margin-top:.6rem;background:none;border:0;color:var(--yellow);font:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline;padding:0}
 main{max-width:52rem;margin:0 auto;padding:0 1.4rem}
 section{padding:4.5rem 0 0}
 h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.2rem}
@@ -46,7 +42,6 @@ h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.2rem}
 .tl p{margin:.3rem 0 0}
 .certs{margin:0;padding:0;list-style:none}.certs li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
 .certs span{color:var(--mute);white-space:nowrap}
-.lessons{padding-left:1.2rem}.lessons li{margin:.7rem 0}
 .skills{max-width:40rem}
 footer{margin-top:5rem;background:var(--board);color:var(--chalk);padding:2.5rem clamp(1.2rem,5vw,4rem)}
 footer a{color:var(--yellow)}
@@ -87,35 +82,37 @@ footer a{color:var(--yellow)}
 <nav aria-label="Main"><a href="#about">About me</a><a href="#projects">Projects</a><a href="#work">Work</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 <div class="hc">
 <h1>Ridoy Hasan</h1>
-<p class="lead">Physics graduate. I build machine learning that I try hard to break before I trust it. ML intern at FlyRank AI, applying for MSc scholarships in scientific machine learning and computational science.</p>
-<div class="btns"><a class="btn p" href="https://ridoy1211.github.io/Flyrank-Internship-ML/">Read the paper</a><a class="btn" href="https://github.com/ridoy1211">GitHub</a><a class="btn" href="cv.pdf">CV (PDF)</a></div>
-<blockquote class="q" id="quote"><p></p><small></small><button type="button" id="nq">Another quote</button></blockquote>
-<p class="hint">Move your cursor. The dots are a wave equation, not a screensaver.</p>
+<p class="lead">I’m a physics graduate from Comilla University. My projects use machine learning to study how heat spreads and to decide which pages to review for declining search clicks.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="https://github.com/ridoy1211">GitHub</a></div>
 </div>
 </header>
 <main>
 <section id="about"><h2>About me</h2>
-<p>I am a physics graduate from Comilla University (BSc Hons, 2020 to 2025) who moved into machine learning because I wanted to test ideas against data, not only derive them. At FlyRank AI I built a validated model on a 79-million-row production search warehouse. The part I am proudest of is not the score. It is the leakage I caught, the baseline that scored zero, and the confidence interval I reported anyway.</p>
-<p>That habit is what I want to bring to scientific machine learning. My current project, pinn-audit, asks a plain question: do physics-informed neural networks actually beat classical PDE solvers when you check them against exact solutions? I am applying for MSc scholarships in scientific machine learning and computational science, where careful evaluation matters as much as clever models.</p>
-<p>Alongside my studies I founded two small companies and led speaker sessions and mentor matching at Aspire Institute. That taught me to deliver, to communicate clearly, and to work with people across time zones.</p></section>  
+<p>I’m applying for MSc scholarships in scientific machine learning and computational science. I’m interested in what models can learn from limited measurements and how their results compare with simpler methods.</p>
+<p>Alongside my studies, I founded two small companies and organized speaker sessions and mentor matching at Aspire Institute.</p>
+</section>
 
 <section id="projects"><h2>Projects</h2>
-<article class="pj tilt"><h3>The Great Decoupling</h3>
-<p>Some search pages keep their impressions and quietly lose their clicks. I built an early-warning model for them on FlyRank's production warehouse, with validation grouped by client and a leakage audit.</p>
-<p>The hand-written baseline scored 0.00 precision@50. A Random Forest reached 1.93&times; lift, and its 95% interval [0.00, 0.16] spans zero. The paper reports that plainly, because the honest number is the useful one.</p>
-<p class="l"><a href="https://ridoy1211.github.io/Flyrank-Internship-ML/">Read the paper</a> and <a href="https://github.com/ridoy1211/Flyrank-Internship-ML">see the code</a></p></article>
-<article class="pj tilt"><h3>pinn-audit</h3>
-<p>Do physics-informed neural networks actually beat classical PDE solvers? A reproducible test against exact solutions, because a solver is only impressive if you can check it.</p>
-<p class="l"><a href="https://github.com/ridoy1211/pinn-audit">See the code</a></p></article>
-<h3 style="margin:2rem 0 .4rem">Lessons paid for in reruns</h3>
-<ul class="lessons"><li>A random split is the most expensive way to fool yourself.</li><li>If your AUC is 0.99, you have not discovered something. You have leaked something.</li><li>Set the random seed. Then check your row order, because it will humble you.</li><li>Report the baseline even when it scores zero. Especially then.</li></ul></section>
+<article class="pj tilt">
+<h3>Estimating heat diffusivity with physics-informed machine learning</h3>
+<p>I led an independent study comparing a neural network trained with the heat equation and a classical method. Both estimated how fast heat spreads from a few noisy, simulated readings with the starting temperature unknown.</p>
+<p>In one test with 10 readings, a penalty favoring smoother starting profiles reduced the classical method’s median starting-temperature error from 37.3% to 8.5%. The main comparison of mixed and late measurement schedules was inconclusive.</p>
+<p class="l"><a href="https://ridoy1211.github.io/pinn-audit/">Heat diffusion study</a> · <a href="https://github.com/ridoy1211/pinn-audit">Code and results</a></p>
+</article>
+<article class="pj tilt">
+<h3>Prioritizing pages for click-decline review</h3>
+<p>For my FlyRank AI capstone, I tested whether logistic regression and a random forest could improve on simple rules for picking 50 pages to review for a later drop in search clicks. I trained on earlier data and accounted for pages whose outcomes were unknown.</p>
+<p>The results left it unclear whether the learned rankings improved on the simple rules.</p>
+<p class="l"><a href="https://ridoy1211.github.io/Flyrank-Internship-ML/">FlyRank capstone report</a> · <a href="https://github.com/ridoy1211/Flyrank-Internship-ML">Code and results</a></p>
+</article>
+</section>
 
 <section id="work"><h2>Work</h2>
 <ol class="tl">
-<li><time>Jul 2026 to present, remote</time><h3>Machine Learning Intern, FlyRank AI</h3><p>Built and compared rule-based baselines and tree-based models, applied embeddings and clustering to unstructured data, and solved intent-classification and opportunity-scoring problems. Shipped a capstone with ranked, human-reviewed recommendations.</p></li>
+<li><time>2026, remote</time><h3>Machine Learning Intern, FlyRank AI</h3><p>Worked on text embeddings, clustering, intent classification, and ranking. The capstone evaluated ways to prioritize pages for manual review.</p></li>
 <li><time>Jan to Dec 2025, remote</time><h3>Domain Leader, Business, Aspire Institute</h3><p>Led speaker sessions and networking events, and connected mentors with participants.</p></li>
 </ol>
-<h3 class="sub">Companies I founded, in order</h3>
+<h3 class="sub">Companies I founded</h3>
 <div class="cos">
 <a class="co" href="https://www.facebook.com/p/Tenesign-61550885944814/" target="_blank" rel="noopener"><time>Oct 2024 to present, Comilla</time><b>Tenesign</b><p>Founder. Runs operations, product development, partnerships, and marketing.</p><span>Visit Tenesign on Facebook</span></a>
 <a class="co" href="https://www.linkedin.com/company/webentiondigi" target="_blank" rel="noopener"><time>Nov 2024 to present, remote</time><b>Webention</b><p>Founder and CTO. A digital agency for websites, branding, and marketing, working with clients worldwide.</p><span>Visit Webention on LinkedIn</span></a>
@@ -172,19 +169,15 @@ footer a{color:var(--yellow)}
 <div class="ct">
 <img class="me" src="ridoy.jpg" alt="Portrait of Ridoy Hasan" width="160" height="160" loading="lazy">
 <div>
-<p>Professors, scholarship committees, and collaborators: I would be glad to hear from you. Based in Comilla, Bangladesh (UTC+6).</p>
+<p>I welcome messages about research, graduate study, and collaboration. I’m based in Comilla, Bangladesh (UTC+6).</p>
 <p class="cta"><a class="btn2 p2" href="mailto:hridoydez@gmail.com?subject=Enquiry%20from%20your%20portfolio">Email me</a><button type="button" class="btn2" id="cp">Copy email</button><a class="btn2" href="https://www.linkedin.com/in/ridoy-hasan7/" target="_blank" rel="noopener">Message on LinkedIn</a></p>
 <p class="small" id="cpm" role="status"></p>
 </div></div></section>
 </main>
-<footer><p>Built with Three.js and a baseline that scored zero. &copy; 2026 Ridoy Hasan. <a href="https://ridoy1211.github.io/Flyrank-Internship-ML/">Paper</a> and <a href="https://github.com/ridoy1211/Portfolio">source</a>.</p></footer>
+<footer><p>&copy; 2026 Ridoy Hasan. <a href="https://github.com/ridoy1211/Portfolio">Website source</a>.</p></footer>
 <button class="top" id="top" type="button" aria-label="Back to top">&uarr;</button>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-const Q=[["The first principle is that you must not fool yourself, and you are the easiest person to fool.","Richard Feynman, Cargo Cult Science, 1974"],["All models are wrong, but some are useful.","George E. P. Box"],["What I cannot create, I do not understand.","Richard Feynman, left on his blackboard"],["My hand-written baseline scored 0.00 precision@50. It remains my most consistent model.","Me, Week 4"]];
-let qi=0;const qp=document.querySelector('#quote p'),qs=document.querySelector('#quote small');
-function showQ(){qp.textContent='\u201C'+Q[qi][0]+'\u201D';qs.textContent=Q[qi][1];qi=(qi+1)%Q.length}
-document.getElementById('nq').onclick=showQ;showQ();
 document.querySelectorAll('.tilt').forEach(el=>{el.addEventListener('mousemove',e=>{const b=el.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;el.style.transform='perspective(800px) rotateY('+x*6+'deg) rotateX('+-y*6+'deg)'});el.addEventListener('mouseleave',()=>el.style.transform='')});
 if(window.THREE){
 const hero=document.querySelector('.hero'),cv=document.getElementById('bg'),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true}),S=new THREE.Scene(),C=new THREE.PerspectiveCamera(55,1,.1,100);
@@ -202,7 +195,6 @@ p[k+1]=Math.sin(x*.9-t*1.2)*Math.cos(z*.6)*.5+Math.sin(d*1.4-t*2.2)*.5/(1+.18*d)
 G.attributes.position.needsUpdate=true;pts.rotation.y=mx*.5;C.position.set(0,6+my*2.5,12);C.lookAt(0,0,0);R.render(S,C);
 if(!calm)requestAnimationFrame(tick)}
 requestAnimationFrame(tick)}
-console.log('Found the console. Reviewers like you are my favourite kind.');
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.chips li').forEach(li=>li.hidden=b.dataset.f!=='all'&&li.dataset.c!==b.dataset.f)});  
 document.getElementById('cp').onclick=()=>{const m=document.getElementById('cpm');navigator.clipboard.writeText('hridoydez@gmail.com').then(()=>{m.textContent='Email copied.'},()=>{m.textContent='Copy failed. Write to hridoydez@gmail.com.'})};
 const tb=document.getElementById('top');addEventListener('scroll',()=>tb.classList.toggle('on',scrollY>600));tb.onclick=()=>scrollTo({top:0,behavior:'smooth'});
