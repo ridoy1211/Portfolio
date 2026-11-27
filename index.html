@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ridoy Hasan | Physics, Applied ML, Scientific Machine Learning</title>
-<meta name="description" content="Ridoy Hasan, physics graduate from Comilla University. Projects on estimating heat diffusivity and prioritizing pages for search click-decline review.">
+<meta name="description" content="Physics graduate from Comilla University interested in computational physics, applied machine learning, and data analysis.">
 <meta name="theme-color" content="#14302b">
 <meta property="og:title" content="Ridoy Hasan | Physics and Scientific Machine Learning">
-<meta property="og:description" content="Research on heat diffusion, a FlyRank machine learning capstone, and experience in physics and applied machine learning.">
+<meta property="og:description" content="Physics graduate from Comilla University interested in computational physics, applied machine learning, and data analysis.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -27,6 +27,16 @@ nav a{color:var(--chalk);text-decoration:none;font-weight:500}nav a:hover{text-d
 .btns{display:flex;flex-wrap:wrap;gap:.8rem}
 .btn{padding:.7rem 1.2rem;border:2px solid var(--chalk);color:var(--chalk);text-decoration:none;font-weight:600;border-radius:3px}
 .btn.p{background:var(--yellow);border-color:var(--yellow);color:var(--board)}.btn:hover{transform:translateY(-2px)}
+.physics-quotes{max-width:38rem;margin:1.5rem 0 0;padding-left:1rem;border-left:3px solid var(--yellow)}
+.quote-items{display:grid}
+.quote-items figure{grid-area:1/1;margin:0}
+.quote-items figure[hidden]{display:block;visibility:hidden}
+.quote-items blockquote{margin:0;font:1.125rem/1.45 Fraunces,Georgia,serif}
+.quote-items blockquote p{margin:0}
+.quote-items figcaption{font-size:.9rem;line-height:1.5;margin-top:.45rem}
+.physics-quotes a{color:var(--chalk)}
+.quote-controls:not([hidden]){display:flex;flex-wrap:wrap;gap:0 1rem}
+.quote-controls button{min-height:2.75rem;border:0;padding:.25rem 0;background:none;color:var(--yellow);font:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline}
 main{max-width:52rem;margin:0 auto;padding:0 1.4rem}
 section{padding:4.5rem 0 0}
 h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.2rem}
@@ -72,7 +82,7 @@ footer a{color:var(--yellow)}
 .small{font-size:.9rem;color:var(--mute);margin:.6rem 0 0;min-height:1.4rem}
 .top{position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border:0;border-radius:50%;background:var(--board);color:var(--yellow);font-size:1.3rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:5}
 .top.on{opacity:1;pointer-events:auto}
-#about p{max-width:44rem;margin:0 0 1rem;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+#about p{max-width:44rem;margin:0 0 1rem}
 #about p:first-of-type{font-family:Fraunces,Georgia,serif;font-size:1.25rem;line-height:1.55}  
 </style>
 </head>
@@ -82,14 +92,34 @@ footer a{color:var(--yellow)}
 <nav aria-label="Main"><a href="#about">About me</a><a href="#projects">Projects</a><a href="#work">Work</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 <div class="hc">
 <h1>Ridoy Hasan</h1>
-<p class="lead">I’m a physics graduate from Comilla University. My projects use machine learning to study how heat spreads and to decide which pages to review for declining search clicks.</p>
+<p class="lead">I’m a physics graduate from Comilla University. My interests include computational physics, applied machine learning, and data analysis.</p>
 <div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="https://github.com/ridoy1211">GitHub</a></div>
+<div class="physics-quotes" role="group" aria-label="Physics quotes">
+  <div class="quote-items" aria-live="off" aria-atomic="true">
+    <figure>
+      <blockquote><p>“The first principle is that you must not fool yourself—and you are the easiest person to fool.”</p></blockquote>
+      <figcaption>Richard P. Feynman · <cite><a href="https://calteches.library.caltech.edu/51/2/CargoCult.htm">Cargo Cult Science</a></cite></figcaption>
+    </figure>
+    <figure hidden>
+      <blockquote><p>“The whole of science is nothing more than a refinement of everyday thinking.”</p></blockquote>
+      <figcaption>Albert Einstein · <cite><a href="https://www.sciencedirect.com/science/article/pii/S0016003236910475">Physics and Reality</a></cite></figcaption>
+    </figure>
+    <figure hidden>
+      <blockquote><p>“If I have seen further, it is by standing on the shoulders of giants.”</p></blockquote>
+      <figcaption>Isaac Newton · <cite><a href="https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton-3/">Letter to Robert Hooke</a></cite></figcaption>
+    </figure>
+  </div>
+  <div class="quote-controls" hidden>
+    <button type="button" id="quote-next">Next quote</button>
+    <button type="button" id="quote-toggle">Pause quotes</button>
+  </div>
+</div>
 </div>
 </header>
 <main>
 <section id="about"><h2>About me</h2>
-<p>I’m applying for MSc scholarships in scientific machine learning and computational science. I’m interested in what models can learn from limited measurements and how their results compare with simpler methods.</p>
-<p>Alongside my studies, I founded two small companies and organized speaker sessions and mentor matching at Aspire Institute.</p>
+<p>I use Python to build and test models. I’m interested in how well they work with limited or noisy data and how they compare with simpler methods.</p>
+<p>I’m seeking MSc opportunities in computational science and scientific machine learning. I’ve also founded two small companies and organized speaker sessions and mentor matching at Aspire Institute.</p>
 </section>
 
 <section id="projects"><h2>Projects</h2>
@@ -178,6 +208,35 @@ footer a{color:var(--yellow)}
 <button class="top" id="top" type="button" aria-label="Back to top">&uarr;</button>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
+const quoteItems = document.querySelector('.quote-items');
+const quotes = quoteItems.querySelectorAll('figure');
+const quoteToggle = document.getElementById('quote-toggle');
+const quoteInterval = 14000;
+let quoteIndex = 0;
+let quoteTimer = null;
+
+function advanceQuote() {
+  quotes[quoteIndex].hidden = true;
+  quoteIndex = (quoteIndex + 1) % quotes.length;
+  quotes[quoteIndex].hidden = false;
+}
+
+function setQuoteRotation(playing) {
+  clearInterval(quoteTimer);
+  quoteTimer = playing ? setInterval(advanceQuote, quoteInterval) : null;
+  quoteItems.setAttribute('aria-live', playing ? 'off' : 'polite');
+  quoteToggle.textContent = playing ? 'Pause quotes' : 'Play quotes';
+}
+
+document.getElementById('quote-next').addEventListener('click', () => {
+  setQuoteRotation(false);
+  advanceQuote();
+});
+quoteToggle.addEventListener('click', () => setQuoteRotation(quoteTimer === null));
+quoteItems.addEventListener('focusin', () => setQuoteRotation(false));
+setQuoteRotation(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+document.querySelector('.quote-controls').hidden = false;
+
 document.querySelectorAll('.tilt').forEach(el=>{el.addEventListener('mousemove',e=>{const b=el.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;el.style.transform='perspective(800px) rotateY('+x*6+'deg) rotateX('+-y*6+'deg)'});el.addEventListener('mouseleave',()=>el.style.transform='')});
 if(window.THREE){
 const hero=document.querySelector('.hero'),cv=document.getElementById('bg'),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true}),S=new THREE.Scene(),C=new THREE.PerspectiveCamera(55,1,.1,100);
